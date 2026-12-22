@@ -11,7 +11,7 @@ export const PROFILE = {
   phone: '+91 7339436684',
   linkedin: 'https://www.linkedin.com/in/rithanya-priscilla-r-43303b285/',
   // Replace `portraitUrl` with your image path (e.g. '/portrait.jpg' after adding portrait.jpg to /public)
-  portraitUrl: 'resume.png',
+  portraitUrl: '/resume.png',
 };
 
 export const NAV_LINKS = [
